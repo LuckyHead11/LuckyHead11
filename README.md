@@ -10,7 +10,7 @@
 
 - 💬 Ask me about **python, and other syntax.**
 
-- 📫 How to reach me **jkirby4911@gmail.com**
+- 📫 How to reach me **jkirby4911school@gmail.com**
 
 
 <h3 align="left">Connect with me:</h3>
